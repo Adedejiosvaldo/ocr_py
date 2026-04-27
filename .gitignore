@@ -1,0 +1,39 @@
+# Environments
+.env
+.venv
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+logs/
+*.log
+
+# Windows specific
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Deployment / Zip bundles
+*.zip
+python_ocr_bundle.zip
+
+# VS Code / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary uploaded files (if your API saves them)
+temp/
+tmp/
+uploads/
+
+# Model weights (if RapidOCR downloads them to a cache inside the project)
+.cache/
